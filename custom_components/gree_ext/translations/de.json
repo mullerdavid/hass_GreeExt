@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Gree Climate Extension",
+        "description": "Richte die Integration Gree Climate Extension ein, um die erweiterten Schwenkfunktionen deiner Gree-Geräte zu aktivieren."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Bereits eingerichtet. Es ist nur eine Konfiguration möglich."
+    }
+  },
+  "entity": {
+    "select": {
+      "horizontal_swing": {
+        "state": {
+          "default": "Standard",
+          "full_swing": "Gesamter Schwenkbereich",
+          "left": "Links",
+          "left_center": "Halblinks",
+          "center": "Mitte",
+          "right_center": "Halbrechts",
+          "right": "Rechts"
+        }
+      },
+      "vertical_swing": {
+        "state": {
+          "default": "Standard",
+          "full_swing": "Gesamter Schwenkbereich",
+          "fixed_upper": "Fest oben",
+          "fixed_upper_middle": "Fest oberhalb der Mitte",
+          "fixed_middle": "Fest in der Mitte",
+          "fixed_lower_middle": "Fest unterhalb der Mitte",
+          "fixed_lower": "Fest unten",
+          "swing_upper": "Oben schwenken",
+          "swing_upper_middle": "Oberhalb der Mitte schwenken",
+          "swing_middle": "In der Mitte schwenken",
+          "swing_lower_middle": "Unterhalb der Mitte schwenken",
+          "swing_lower": "Unten schwenken"
+        }
+      }
+    }
+  }
+}
